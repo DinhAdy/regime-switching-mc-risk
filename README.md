@@ -17,7 +17,7 @@ KEEP IN MIND THAT ALL OF THESE ARE SELF-BOOTSTRAPPING, MEANING THAT NOTHING IS N
 Also, if you want to see an example of the output for Monte Carlo - SQL Version, go here 
 
 
-* **[Example Output](MC(SQL)/Example-Output):** 
+**[Example Output](MC(SQL)/Example-Output):** 
 
 
 Thanks for checking it out. Enjoy!
