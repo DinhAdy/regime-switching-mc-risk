@@ -14,6 +14,8 @@ KEEP IN MIND THAT ALL OF THESE ARE SELF-BOOTSTRAPPING, MEANING THAT NOTHING IS N
 
 
 cd "MC(SQL)"
+
+
 pip install -r requirements.txt
 
 
