@@ -138,7 +138,7 @@ if __name__ == "__main__":
     # 1. Your portfolio stocks (matches MC(1.1.0 - SQL).py):
     stock_tickers = [
             "BRK-B", "CI", "EBAY", "VRSN", "XOM", 
-    "PPL", "WMT", "MA", "COP", "PM", "UPS",  
+    "PPL", "WMT", "MA", "COP", "PM", "LLY",  
 ]
 
     # Run ingestion (pure data fetch & store - no math/calculations)
