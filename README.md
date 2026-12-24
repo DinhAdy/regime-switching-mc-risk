@@ -10,7 +10,7 @@ This zip folder contains the database, as well as SQL fetching files. MCDataFetc
 market_db.py does all the work of fetching it, MCDataFetch-SQL.py is the human interaction version. I have also updated it so that it fetches all of the historical data to simulate panic, making the portfolio VaR values very realistic and brutal because I have taken into account black swan events(catastrophic crashes in the stock market). 
 
 
-As noted in the file header, this requires Python 3.13 or lower to run. KEEP IN MIND THAT ALL OF THESE ARE SELF-BOOTSTRAPPING, MEANING THAT NOTHING IS NEEDED OTHER THAN PYTHON. IT WILL AUTOMATICALLY BOOTSTRAP PIP AND ALL THE REQUIRED IMPORTS FOR YOU. But if you want to manually install it and want full control over the code, refer to requirements.txt for the required installment and run: 
+As noted in the file header, this requires Python 3.13 or lower to run. KEEP IN MIND THAT ALL OF THESE ARE SELF-BOOTSTRAPPING, MEANING THAT NOTHING IS NEEDED OTHER THAN PYTHON. IT WILL AUTOMATICALLY BOOTSTRAP PIP AND ALL THE REQUIRED IMPORTS FOR YOU. But if you want to manually install it and want full control over the code, delete the big chunk of pip bootstrapping code at the top and refer to requirements.txt for the required installment and run: 
 
 
 cd "MC(SQL)"
