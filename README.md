@@ -25,4 +25,7 @@ Also, if you want to see an example of the output for Monte Carlo - SQL Version,
 **[Example Output](MC(SQL)/Example-Output)** 
 
 
+This project was architected, directed, and validated by the author, with AI-assisted coding tools (such as GitHub Copilot / LLMs) used to accelerate boilerplate implementation, NumPy vectorization, and code refactoring. All quantitative modeling choices, statistical assumptions, and system trade-offs were independently verified and stress-tested by the author.
+
+
 Thanks for checking it out. Enjoy!
